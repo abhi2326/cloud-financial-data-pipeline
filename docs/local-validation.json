@@ -1,0 +1,13 @@
+{
+  "raw": 5026,
+  "accepted": 5000,
+  "rejected": 26,
+  "rejection_reasons": {
+    "DUPLICATE": 25,
+    "INVALID": 1
+  },
+  "audit_rows": 5000,
+  "successful_count": 3767,
+  "successful_cents": 189548259,
+  "reconciled": true
+}

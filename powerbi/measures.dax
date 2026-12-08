@@ -1,0 +1,6 @@
+// Import gold/daily_kpi.csv as daily_kpi or connect to the Snowflake view.
+Transaction Count = SUM(daily_kpi[transaction_count])
+Successful Count = SUM(daily_kpi[successful_count])
+Successful Value = DIVIDE(SUM(daily_kpi[successful_cents]), 100)
+Success Rate = DIVIDE([Successful Count], [Transaction Count])
+Failed Count = [Transaction Count] - [Successful Count]
